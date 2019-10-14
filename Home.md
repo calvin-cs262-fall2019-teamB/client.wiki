@@ -1,6 +1,6 @@
 Welcome to the client wiki!
 
-Design Models
+Design Models \n
     * Domain Model
     * User Interface Model
     * Deployment Model
