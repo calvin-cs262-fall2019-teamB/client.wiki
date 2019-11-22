@@ -3,9 +3,11 @@
 Match with other students:
 	Functionality: match with others through swipe feature
 	Usability: will be on the home page, and can view them on matches page
-	Reliability: don't crash, swipe is smooth
-	Performance: smooth and properly adds match to list
+	Reliability: don't crash, changing possible matches is smooth
+	Performance: smooth and properly adds match to list (should be able to match someone in 15-30 seconds)
 	Supportability: will be able to test when the database is ready
+        Non-functional: Have not implemented adding to match list yet in DB
+
 	
 	Comments:
 		- need to be able to see other users' profiles and match with them
@@ -16,8 +18,9 @@ Message other users:
 	Functionality: chat with other users with Bible verses
 	Usability: will have its own page and should list all people you can chat with
 	Reliability: send the messages reliably, don't crash
-	Performance: send messages smoothly and correctly
+	Performance: send messages smoothly and correctly (should be able to find chat page in 30-45 seconds)
 	Supportability: will be able to test and optimize when the database is ready
+        Non-functional: Still need to implement the chatting capabilities
 
 	Comments:
 		- build up the chat page so that messages can be passed between users
@@ -30,6 +33,7 @@ Meet new people:
 	Reliability: theoretically useable as long as the app exists
 	Performance: up to the users how they interact with those whom they meet with
 	Supportability: can't really test this
+        Non-functional: needs to be in deployment for this to actually happen
 
 	Comments:
 		- this resulting aspect of the app won't happen until it is in the deployment
@@ -41,6 +45,7 @@ Improve the Calvin experience:
 	Reliability: time will tell
 	Performance: N/A
 	Supportability: supported through the app itself
+        Non-functional: again, needs to be in deployment for this to happen
 
 	Comments:
 		- we hope that this app will help the Calvin community grow together
