@@ -17,8 +17,7 @@ If you want to send a direct message to this person, do the following:
 ## Section 2: Chat with other users
 Imagine you want to send a message to a user you have matched with.  To send a message, do the following:
 
-        1. To enter a chat, click the user you wish to chat with then click the message icon in 
-the top right-hand corner. 
+        1. To enter a chat, click the user you wish to chat with then click the message icon in the top right-hand corner. 
 
         2. In the chat page, to send a message click the message box and type the message you wish to send. Once you have typed your message, click the send message icon found to the right of the message box. 
 
