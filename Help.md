@@ -5,10 +5,10 @@ You can message one of your matches from within the app.
 Imagine that you were just notified that you matched with someone on the app.
 
 If you want to send a direct message to this person, do the following:
-	1)Open the app on your device and logon using your username and password.
-	2)Once logged on, tap on the matches page at the bottom (human shape).
-	3)From the matches page, tap the chat button at the top (looks like a chat bubble).
-	4)Select the desired user and begin chatting!
+	1. Open the app on your device and logon using your username and password.
+	2. Once logged on, tap on the matches page at the bottom (human shape).
+	3. From the matches page, tap the chat button at the top (looks like a chat bubble).
+	4. Select the desired user and begin chatting!
 
 ## Section 2:
 ## Section 3: Matching with other users
