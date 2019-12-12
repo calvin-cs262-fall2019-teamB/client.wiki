@@ -1,4 +1,4 @@
-Section 1: Messaging a matched user.
+## Section 1: Messaging a matched user.
 
 You can message one of your matches from within the app.
 
@@ -10,11 +10,19 @@ If you want to send a direct message to this person, do the following:
 	3)From the matches page, tap the chat button at the top (looks like a chat bubble).
 	4)Select the desired user and begin chatting!
 
-Section 2:
-Section 3:
-Section 4:
+## Section 2:
+## Section 3: Matching with other users
 
-Section 5: Find Matches
+You can use the home page of the Calvin Dating App to match with other users.
+
+Imagine that you want to match other users. The following detailed steps explain how to match with other users:
+	1. If you wish to match with someone, press the "match" button. The match button is on the lower right section of the screen.
+	2. If you wish to not match with someone, press the "pass" button. The match button is on the lower left section of the screen.
+	3. A match completes when both you and the other user attempt to match each other. 
+
+## Section 4:
+
+## Section 5: Find Matches
 
 After matching with other student you will want to find people who you matched with
 
