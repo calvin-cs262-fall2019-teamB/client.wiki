@@ -14,7 +14,12 @@ If you want to send a direct message to this person, do the following:
 
 	4. Select the desired user and begin chatting!
 
-## Section 2:
+## Section 2: Chat with other users
+To enter a chat, click the user you wish to chat with then click the message icon in 
+the top right-hand corner. 
+
+In the chat page, to send a message click the message box and type the message you wish to send. Once you have typed your message, click the send message icon found to the right of the message box. 
+
 ## Section 3: Matching with other users
 
 You can use the home page of the Calvin Dating App to match with other users.
