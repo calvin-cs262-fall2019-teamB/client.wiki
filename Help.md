@@ -21,7 +21,9 @@ You can use the home page of the Calvin Dating App to match with other users.
 
 Imagine that you want to match other users. The following detailed steps explain how to match with other users:
 	1. If you wish to match with someone, press the "match" button. The match button is on the lower right section of the screen.
+
 	2. If you wish to not match with someone, press the "pass" button. The match button is on the lower left section of the screen.
+
 	3. A match completes when both you and the other user attempt to match each other. 
 
 ## Section 4:
@@ -31,7 +33,10 @@ Imagine that you want to match other users. The following detailed steps explain
 After matching with other student you will want to find people who you matched with
 
 After logging in you will find your self at the homepage.
-    1) Look to the bottom left, you will see the matches button.
-    2) Click on the matches button. This will take you to the matches tab.
-    3) On this page you can click and drag to scroll through you matches until you find the one you were looking for.
+    1. Look to the bottom left, you will see the matches button.
+
+    2. Click on the matches button. This will take you to the matches tab.
+
+    3. On this page you can click and drag to scroll through you matches until you find the one you were looking for.
+
 
